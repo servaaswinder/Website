@@ -1,14 +1,12 @@
 # Website — servaaswinder.nl
 
-Schoolwebsite (Jekyll, vanilla JS) voor Natuurkunde, Fotografie en Technasium.
+Schoolwebsite (Jekyll, vanilla JS) voor natuurkunde.
 GitHub Pages; `main` is productie, `.github/workflows/pages.yml` bouwt en deployt.
 
 ## Structuur
 
 ```
 ├── Natuurkunde/          # Per klas (3H, 4H, 4V, 5H, 6V); archief/2526/, simulaties/, Verslagen/
-├── Fotografie/           # Fotogalerij
-├── Technasium/           # Projectpagina's
 ├── Informatica/          # Alleen redirect-stubs naar northgo-informatica.nl — niet uitbreiden
 ├── docent/               # Privépagina's achter Firebase-login
 ├── _includes/            # head-nk, site-header-nk, site-footer-nk, practicum-*
