@@ -18,4 +18,5 @@ exclude:
   - "bin"
   - "scripts"
   - "CLAUDE.md"
+  - "HANDLEIDING.md"
   - "AGENTS.md"
