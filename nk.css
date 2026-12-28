@@ -75,11 +75,19 @@ img { max-width: 100%; display: block; }
 }
 .brand { display: flex; flex-direction: column; gap: 2px; }
 .brand__name {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
   font-family: var(--font-head);
   font-weight: 600;
   font-size: 19px;
   color: #fff;
   line-height: 1.1;
+}
+.brand__name s {
+  color: rgba(255, 255, 255, .55);
+  text-decoration-color: var(--accent-on-dark);
+  text-decoration-thickness: 2px;
 }
 .brand__sub {
   font-family: var(--font-mono);

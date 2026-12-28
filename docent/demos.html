@@ -194,7 +194,7 @@ sitemap: false
 				const snap = await getDoc(doc(db, "docent", "demonstraties"));
 				if (!snap.exists()) { status.textContent = "Document niet gevonden."; return; }
 				const data = snap.data();
-				document.title = data.title + " · Servaas Winder";
+				document.title = data.title + " · Jelle Ammerlaan";
 				document.getElementById("page-title").textContent = data.title;
 				const updated = data.updated?.toDate?.();
 				document.getElementById("meta").textContent = updated
